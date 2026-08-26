@@ -1,4 +1,4 @@
-# 📊 Pandas Analyzer
+# Pandas Analyzer
 
 A menu-driven **Data Analysis & Visualization** tool built in Python using **Pandas** and **Matplotlib**. It provides an interactive command-line interface to load CSV datasets, explore and manipulate data, handle missing values, generate descriptive statistics, and create visualizations — all without writing a single line of code.
 
