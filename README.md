@@ -28,7 +28,7 @@ Make sure you have Python 3.x installed along with the following libraries:
 pip install pandas matplotlib
 Installation
 Clone the repository:
-git clone https://github.com/vishakhamaisuriya17-hub/Pandas-Analyzer.git
+git clone https://github.com/pranamiraj083-ship-it/pd_analyzer.git
 Navigate to the project directory:
 cd Pandas-Analyzer/PR_9
 Run the program:
@@ -54,6 +54,5 @@ Contributions are welcome! Feel free to fork this repository, open issues, or su
 📄 License
 This project is open source and available for personal and educational use.
 
-👩‍💻 Author
-Vishakha Maisuriya GitHub: @vishakhamaisuriya17-hub
+
 
